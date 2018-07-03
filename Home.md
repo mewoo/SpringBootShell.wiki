@@ -13,3 +13,20 @@ SpringBoot와 Shell이 통합된 SpringBoot Shell을 사용하여 간단한 쉘 
     </dependency>
 ```
 
+<hr/>
+* 만약 테스트 코드를 작성하지 않을거라면 start.spring.io에서 프로젝트를 생성한 경우 
+자동으로 테스트 관련 dependency가 삽입되는데 pom.xml에서 아래 테스트 관련 dependency와 
+src > test 패키지를 삭제하고 메이븐을 빌드하면 된다.
+
+
+```
+   <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-test</artifactId>
+       <scope>test</scope>
+   </dependency>
+```
+
+메이븐을 빌드할 때 명령어는 `mvn clean install` 을 터미널에서 입력하거나 IDE에서 직접 인스톨을 해도 상관없다.
+빌드를 하면 target > 패키지명-0.0.1-SNAPSHOT.jar 이렇게 jar파일이 생성되고
+이를 실행할 때는 `java -jar target/패키지명-0.0.1-SNAPSHOT.jar` 명령어로 실행할 수 있다.
