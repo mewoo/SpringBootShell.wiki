@@ -30,3 +30,11 @@ src > test 패키지를 삭제하고 메이븐을 빌드하면 된다.
 메이븐을 빌드할 때 명령어는 `mvn clean install` 을 터미널에서 입력하거나 IDE에서 직접 인스톨을 해도 상관없다.
 빌드를 하면 target > 패키지명-0.0.1-SNAPSHOT.jar 이렇게 jar파일이 생성되고
 이를 실행할 때는 `java -jar target/패키지명-0.0.1-SNAPSHOT.jar` 명령어로 실행할 수 있다.
+
+<hr/>
+
+이제 본격적으로 명령어를 추가해보자.
+먼저 클래스를 하나 만들고 클래스에 @ShellComponent annotation을 달아준다.
+그리고 명령어 메소드를 하나 만드는데 메소드에는 @ShellMethod annotation을 달아주고 명령어에 대한 설명을 입력해준다.
+
+
