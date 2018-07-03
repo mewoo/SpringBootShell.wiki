@@ -38,3 +38,14 @@ src > test 패키지를 삭제하고 메이븐을 빌드하면 된다.
 그리고 명령어 메소드를 하나 만드는데 메소드에는 @ShellMethod annotation을 달아주고 명령어에 대한 설명을 입력해준다.
 
 
+![CommandTest1](https://github.com/mewoo/SpringBootShell/blob/master/image/command_test_1.png?raw=true)
+
+
+명령어를 작성한 뒤 메이븐 빌드 후 실행을 하면 shell 명령어를 입력받을 수 있게된다.
+help를 입력하면 
+
+![CommandTest2](https://github.com/mewoo/SpringBootShell/blob/master/image/command_test_2.png?raw=true)
+
+메소드명과 annotation과 함께 달았던 설명이 나오고 
+shell:> test 1 2 
+이렇게 입력하면 3이라는 결과가 출력되는 것을 확인할 수 있다.
